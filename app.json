@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Web Service Contacts",
+    "slug": "web-service-contacts",
+    "android": {
+      "package": "ca.gblearn.webservicecontacts"
+    }
+  }
+}
